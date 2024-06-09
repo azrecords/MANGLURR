@@ -20,12 +20,12 @@ AppUpdatesURL={#MyAppURL}
 DefaultDirName=C:\Program Files\Common Files\VST3\{#MyAppName}
 DefaultGroupName={#MyAppName}
 AllowNoIcons=yes
-LicenseFile=D:\audio\VST Development\MANGLURR\LICENSE
+LicenseFile=../LICENSE
 ; Uncomment the following line to run in non administrative install mode (install for current user only.)
 ;PrivilegesRequired=lowest
-OutputDir=D:\audio\VST Development\MANGLURR\Binaries\Installers
+OutputDir=./
 OutputBaseFilename=MANGLURR
-SetupIconFile=D:\audio\GFX\AZLogo.ico
+SetupIconFile=./AZLogo.ico
 Compression=lzma
 SolidCompression=yes
 WizardStyle=modern
@@ -34,6 +34,6 @@ WizardStyle=modern
 Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Files]
-Source: "D:\audio\VST Development\MANGLURR\Binaries\Compiled\VST3\MANGLURR.vst3"; DestDir: "{app}"; Flags: ignoreversion
+Source: "../Binaries\Compiled\VST3\MANGLURR.vst3"; DestDir: "{app}"; Flags: ignoreversion
 ; NOTE: Don't use "Flags: ignoreversion" on any shared system files
 
